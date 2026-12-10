@@ -27,7 +27,8 @@ To create and configure IAM users and groups in AWS, assign permissions using IA
 
 **Screenshot 1 – AWS IAM Dashboard**
 
-<img width="1917" height="1091" alt="image" src="https://github.com/user-attachments/assets/7f4403d0-e306-45e0-8be7-893ac651aca5" />
+<img width="1897" height="905" alt="Screenshot 2026-12-10 084417" src="https://github.com/user-attachments/assets/64014d68-ac8b-463e-af18-8a6c01ab5a61" />
+
 
 
 
